@@ -21,7 +21,7 @@ describe("parseExecutionFile", () => {
   "num_turns": 4,
   "total_cost_usd": 0.1787414,
   "modelUsage": {
-    "claude-opus-5-5": {
+    "claude-opus-5-6": {
       "contextWindow": 1000000
     }
   }
@@ -64,7 +64,7 @@ describe("buildReviewRecord", () => {
       ],
       fixedIds: ["F2"],
       replies: [reply],
-      model: "claude-opus-5-5",
+      model: "claude-opus-5-6",
       claudeCodeVersion: "2.1.296",
       actionSha: "abc",
       standardsSha256: "def",
