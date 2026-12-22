@@ -331,7 +331,7 @@ describe("full review", () => {
     assert.equal(run.record.schema, 2);
     assert.equal(run.record.source, "claude");
     assert.equal(run.record.mode, "full");
-    assert.equal(run.record.model, "claude-opus-5-5");
+    assert.equal(run.record.model, "claude-opus-5-6");
     assert.equal(run.record.action_sha, "1d6de8cb0c237e7c15e9e1bdf973826ebae490cc");
     assert.equal(run.record.standards_sha256.length, 64);
     assert.equal(run.record.workflow_run_url, "https://github.com/10xerp/example/actions/runs/555");

@@ -19,7 +19,7 @@ describe("action.yml", () => {
       "--restricted",
       '--tools "Bash,Glob,Grep,Read"',
       '--disallowedTools "Bash(git add:*),Bash(git commit:*),Bash(git rm:*)"',
-      "--model claude-opus-5-5",
+      "--model claude-opus-5-6",
       "--max-turns 60",
       '--allowedTools "Glob,Grep,LS,Read,Bash(git diff:*),Bash(git log:*),Bash(git show:*),Bash(git rev-parse:*)"',
     ]);

@@ -9,7 +9,7 @@ import { reviewScope } from "./scope.mjs";
 import { parseVerdictLine, resolveReview, verdictSummary } from "./verdict.mjs";
 
 const env = process.env;
-const REVIEW_MODEL = "claude-opus-5-5";
+const REVIEW_MODEL = "claude-opus-5-6";
 const readJson = (path) => JSON.parse(readFileSync(path, "utf8"));
 const epoch = (iso) => Math.floor(Date.parse(iso) / 1000);
 
